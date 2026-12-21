@@ -26,10 +26,10 @@
   },
   "homepage": "https://github.com/yousefamar/collab-textarea#readme",
   "devDependencies": {
-    "esbuild": "0.17.15",
+    "esbuild": "^0.28.2",
     "y-textarea": "^1.0.0",
+    "y-textarea-names": "0.2.7",
     "y-webrtc": "^10.2.5",
-    "yjs": "^13.5.52",
-    "y-textarea-names": "0.2.7"
+    "yjs": "^13.5.52"
   }
 }
